@@ -1,0 +1,49 @@
+# Docker ignore file - excludes unnecessary files from Docker build context
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+README.md
+
+# Docker files (don't need to copy these into the image)
+Dockerfile
+.dockerignore
+
+# Data files (if large, consider mounting as volume instead)
+# Uncomment if laptop_data.csv is very large
+# laptop_data.csv
+
+# Jupyter notebooks (if any)
+*.ipynb
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
